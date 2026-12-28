@@ -9,7 +9,7 @@ Open-source AI agents, developer tools and Java examples, built around real prob
 | [**vlog-editor-agent**](https://github.com/rishal-dev-labs/vlog-editor-agent) | A Director and 22 specialist AI agents that help edit vlogs in DaVinci Resolve. You approve every important step, and nothing counts as done without proof. | v3.0 |
 | [**filmora-mcp**](https://github.com/rishal-dev-labs/filmora-mcp) | An unofficial MCP server for creating and editing Wondershare Filmora projects by talking to an AI. | Early stage |
 | [**rijcoach**](https://github.com/rishal-dev-labs/rijcoach) | An AI driving coach for learner drivers in Belgium. It reviews recorded drives against the Belgian road code, using a local vision model. | Early stage |
-| [**use-case-tutorial**](https://github.com/rishal-dev-labs/use-case-tutorial) | Java and Spring Boot solutions to common problems: PDF generation, dynamic JPA queries, JPA converters and JSON internationalisation. | Tutorials |
+| [**use-case-tutorial**](https://github.com/rishal-dev-labs/use-case-tutorial) | Java and Spring Boot solutions to common problems: dynamic search with JPA, and generating PDFs, barcodes and Excel files. | Tutorials |
 
 ## How we build
 
